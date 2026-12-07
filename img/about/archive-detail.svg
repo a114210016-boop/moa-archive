@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 820" role="img" aria-labelledby="title desc">
+  <title id="title">MOA ARCHIVE 收藏概念圖</title>
+  <desc id="desc">以層疊紙張、照片框與柔和藍灰色調呈現的原創數位音樂檔案概念插畫。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E9EFF8"/><stop offset="1" stop-color="#C8D4E5"/></linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFF"/><stop offset="1" stop-color="#F5F7FC"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#44536C" flood-opacity=".17"/></filter>
+  </defs>
+  <rect width="1100" height="820" fill="url(#bg)"/>
+  <circle cx="900" cy="140" r="260" fill="#FFF" opacity=".24"/>
+  <g transform="translate(203 114) rotate(-7 310 295)" filter="url(#shadow)">
+    <rect x="45" y="36" width="590" height="570" rx="3" fill="#AABBD5"/>
+    <rect x="20" y="18" width="590" height="570" rx="3" fill="#FFF" opacity=".55"/>
+    <rect x="0" y="0" width="590" height="570" rx="3" fill="url(#paper)"/>
+    <rect x="36" y="36" width="518" height="325" fill="#DCE6F5"/>
+    <path d="M36 286c105-124 195-101 284-51s147-2 234-126v252H36Z" fill="#7188B5" opacity=".58"/>
+    <circle cx="407" cy="116" r="65" fill="#F5F7FC" opacity=".9"/>
+    <text x="39" y="411" fill="#7188B5" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">MOA ARCHIVE / VISUAL NOTES</text>
+    <path d="M40 449h354M40 473h470M40 497h311" stroke="#AABBD5" stroke-width="3" opacity=".7"/>
+  </g>
+  <text x="550" y="760" fill="#7188B5" font-family="Arial,sans-serif" font-size="14" letter-spacing="6" text-anchor="middle">A PLACE TO KEEP THE MOMENTS</text>
+</svg>

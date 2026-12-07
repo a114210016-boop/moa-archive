@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">舞台收藏示意圖</title>
+  <desc id="desc">原創的霧藍色舞台光束與剪影插畫，正式版待替換為已授權演出照片。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#566783"/><stop offset=".58" stop-color="#9DAEC7"/><stop offset="1" stop-color="#202638"/></linearGradient>
+    <radialGradient id="spot"><stop stop-color="#FFF" stop-opacity=".75"/><stop offset="1" stop-color="#DCE6F5" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="270" cy="180" r="270" fill="url(#spot)"/><circle cx="900" cy="160" r="330" fill="url(#spot)" opacity=".75"/>
+  <path d="M270 0 455 575H90ZM918 0l228 575H697Z" fill="#EAF0F8" opacity=".16"/>
+  <path d="M0 635h1200v165H0Z" fill="#202638" opacity=".8"/>
+  <g fill="#202638">
+    <path d="M220 800c-10-88 14-137 55-137s65 49 55 137Zm105-1c-4-109 23-180 62-180s66 71 62 180Zm129 1c-6-94 18-151 55-151s60 57 54 151Zm120 0c-7-114 21-189 61-189s67 75 60 189Zm133 0c-5-94 18-152 55-152s60 58 54 152Z"/>
+  </g>
+  <g stroke="#FFF" stroke-opacity=".52"><path d="M120 603h960" stroke-width="2"/><path d="M170 628h860" stroke-width="1"/></g>
+  <text x="600" y="745" fill="#FFF" font-family="Arial,sans-serif" font-size="17" letter-spacing="6" text-anchor="middle" opacity=".78">LIVE STAGE PLACEHOLDER</text>
+</svg>

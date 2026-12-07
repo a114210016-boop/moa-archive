@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MOA ARCHIVE — TXT 團體、成員、舞台與音樂的非官方視覺收藏。">
+  <title>MOA ARCHIVE — A Visual Archive of TXT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="主要導覽">
+      <a class="brand" href="index.html" aria-label="MOA ARCHIVE 首頁">MOA <span>ARCHIVE</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="開啟導覽選單">
+        <span></span><span></span>
+      </button>
+      <div class="nav-menu" id="primary-menu">
+        <a class="nav-link" href="index.html" aria-current="page">HOME</a>
+        <a class="nav-link" href="team.html">TEAM</a>
+        <a class="nav-link" href="services.html">SERVICES</a>
+        <a class="nav-link" href="contact.html">CONTACT</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero hero-home">
+      <img class="hero-image" src="img/hero/hero-abstract.svg" alt="" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content container">
+        <p class="eyebrow hero-eyebrow">A FAN-MADE VISUAL ARCHIVE</p>
+        <h1>MOA<br>ARCHIVE</h1>
+        <p class="hero-subtitle">A Visual Archive of TOMORROW X TOGETHER</p>
+        <p class="hero-copy">收藏那些關於 TXT 的舞台、成員與音樂記憶。</p>
+        <a class="button button-light" href="#discover">EXPLORE THE ARCHIVE <span aria-hidden="true">↘</span></a>
+      </div>
+      <span class="hero-index" aria-hidden="true">01 / 04</span>
+    </section>
+
+    <section class="section container about-intro" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A STORY IN MOTION</p>
+        <h2>關於 TXT，也關於收藏。</h2>
+      </div>
+      <div class="about-grid">
+        <figure class="image-frame about-image">
+          <img src="img/about/archive-detail.svg" alt="以柔和霧藍色調呈現的抽象收藏檔案視覺">
+          <figcaption>AN ARCHIVE OF MOMENTS</figcaption>
+        </figure>
+        <div class="about-copy">
+          <p class="lead">TOMORROW X TOGETHER，簡稱 TXT。</p>
+          <p>MOA ARCHIVE 是一個以視覺收藏為概念的非官方粉絲網站，將團體與成員介紹、現場演出印象及音樂推薦整理在同一個數位空間。</p>
+          <p>以留白、影像與編輯式排版，邀請你慢慢瀏覽每一段值得珍藏的片刻。</p>
+          <a class="text-link" href="team.html">認識五位成員 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="discover">
+      <div class="container">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow">DISCOVER TXT</p>
+            <h2>走進收藏裡的不同篇章</h2>
+          </div>
+          <p class="section-note">從成員故事到現場與音樂，<br>選一個入口開始探索。</p>
+        </div>
+        <div class="feature-grid">
+          <a class="feature-card" href="team.html">
+            <div class="feature-image"><img src="img/members/member-portrait.svg" alt="" loading="lazy"><span class="feature-number">01</span></div>
+            <div class="feature-body"><p class="eyebrow">THE FIVE</p><h3>TEAM</h3><p>認識 SOOBIN、YEONJUN、BEOMGYU、TAEHYUN 與 HUENINGKAI。</p><span class="text-link">MEET THE MEMBERS <span aria-hidden="true">↗</span></span></div>
+          </a>
+          <a class="feature-card" href="services.html#concerts">
+            <div class="feature-image"><img src="img/concerts/stage-abstract.svg" alt="" loading="lazy"><span class="feature-number">02</span></div>
+            <div class="feature-body"><p class="eyebrow">LIVE & SOUND</p><h3>SERVICES</h3><p>依演出類型瀏覽舞台收藏，繼續探索專輯與推薦歌曲。</p><span class="text-link">EXPLORE THE ARCHIVE <span aria-hidden="true">↗</span></span></div>
+          </a>
+          <a class="feature-card" href="contact.html">
+            <div class="feature-image"><img src="img/about/archive-detail.svg" alt="" loading="lazy"><span class="feature-number">03</span></div>
+            <div class="feature-body"><p class="eyebrow">A NOTE TO US</p><h3>CONTACT</h3><p>查看聯絡方式，或留下對這份收藏的回饋。</p><span class="text-link">GET IN TOUCH <span aria-hidden="true">↗</span></span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="archive-note container">
+      <p class="eyebrow">A PLACE TO REMEMBER</p>
+      <blockquote>「讓每一段旋律與每一束舞台光，都有被收藏的位置。」</blockquote>
+      <a class="button button-outline" href="services.html">BROWSE THE COLLECTION <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand" href="index.html">MOA <span>ARCHIVE</span></a><p>TXT Fan Archive</p></div>
+      <div class="footer-links"><a href="team.html">TEAM</a><a href="services.html">SERVICES</a><a href="contact.html">CONTACT</a></div>
+      <div class="footer-note"><p>非官方粉絲網站，僅供學習與作品展示。</p><p>本網站與 TOMORROW X TOGETHER 及其官方團隊無隸屬關係。</p></div>
+    </div>
+    <div class="container footer-bottom"><span>Copyright © 2026 MOA ARCHIVE</span><a href="https://txt.ibighit.com/eng/" target="_blank" rel="noopener noreferrer">TXT OFFICIAL SITE ↗</a></div>
+  </footer>
+</body>
+</html>

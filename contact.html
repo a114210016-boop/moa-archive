@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="聯絡 MOA ARCHIVE，分享 TXT 收藏網站的建議與回饋。">
+  <title>CONTACT — MOA ARCHIVE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="主要導覽">
+      <a class="brand" href="index.html" aria-label="MOA ARCHIVE 首頁">MOA <span>ARCHIVE</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="開啟導覽選單"><span></span><span></span></button>
+      <div class="nav-menu" id="primary-menu">
+        <a class="nav-link" href="index.html">HOME</a><a class="nav-link" href="team.html">TEAM</a><a class="nav-link" href="services.html">SERVICES</a><a class="nav-link" href="contact.html" aria-current="page">CONTACT</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="page-hero contact-hero">
+      <div class="container page-hero-inner">
+        <div><p class="eyebrow">A NOTE TO THE ARCHIVE</p><h1>LET’S<br>CONNECT</h1><p class="page-hero-subtitle">Share a thought. Leave a note.</p><p class="page-hero-copy">歡迎分享你對這份收藏的想法與建議。</p></div>
+        <div class="page-hero-art"><img src="img/about/archive-detail.svg" alt="" fetchpriority="high"></div>
+      </div>
+      <span class="page-index">04 / 04</span>
+    </section>
+    <section class="section container">
+      <div class="section-heading"><p class="eyebrow">GET IN TOUCH</p><h2>一起讓收藏更完整</h2><p class="section-note">目前尚未設定公開聯絡信箱。你可以透過下方表單體驗欄位檢查；訊息不會被傳送或儲存。</p></div>
+      <div class="contact-grid">
+        <aside class="contact-aside">
+          <div class="contact-card">
+            <p class="eyebrow">CONTACT DETAILS</p><h3>聯絡資訊</h3>
+            <div class="contact-detail"><span>EMAIL</span><p>尚未提供公開聯絡信箱</p></div>
+            <div class="contact-detail"><span>INSTAGRAM</span><p>社群連結待網站管理者確認</p></div>
+            <div class="contact-detail"><span>TXT OFFICIAL</span><a href="https://txt.ibighit.com/eng/" target="_blank" rel="noopener noreferrer">前往 TXT 官方網站 ↗</a></div>
+          </div>
+          <figure class="contact-visual"><img src="img/about/archive-detail.svg" alt="層疊霧藍色紙張的收藏檔案示意圖" loading="lazy"><figcaption>NOTES FROM MOA ARCHIVE</figcaption></figure>
+        </aside>
+        <div class="feedback-panel">
+          <p class="eyebrow">SEND A NOTE</p><h3>留下回饋</h3>
+          <form class="feedback-form" id="feedback-form">
+            <div class="form-field"><label for="name">姓名／暱稱 <span>選填</span></label><input id="name" name="name" type="text" autocomplete="name" placeholder="你希望我們如何稱呼你？"></div>
+            <div class="form-field"><label for="email">電子郵件 <span>選填</span></label><input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" aria-describedby="email-hint"><small id="email-hint">目前沒有設定回覆信箱；此欄不會被傳送或保存。</small></div>
+            <div class="form-field"><label for="topic">主題 <span class="required-label">必填</span></label><select id="topic" name="topic" required><option value="">請選擇回饋主題</option><option value="suggestion">網站建議</option><option value="content">內容更正</option><option value="other">其他</option></select></div>
+            <div class="form-field"><label for="message">訊息 <span class="required-label">必填</span></label><textarea id="message" name="message" rows="5" required minlength="5" placeholder="寫下你的想法……"></textarea></div>
+            <p class="form-privacy">此靜態網站未連接資料傳送服務。送出只會檢查必填欄位，不會寄信、上傳或保存內容。</p>
+            <button class="button button-dark form-submit" type="submit">檢查表單 <span aria-hidden="true">↗</span></button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-main"><div class="footer-brand"><a class="brand" href="index.html">MOA <span>ARCHIVE</span></a><p>TXT Fan Archive</p></div><div class="footer-links"><a href="team.html">TEAM</a><a href="services.html">SERVICES</a><a href="contact.html">CONTACT</a></div><div class="footer-note"><p>非官方粉絲網站，僅供學習與作品展示。</p><p>本網站與 TOMORROW X TOGETHER 及其官方團隊無隸屬關係。</p></div></div>
+    <div class="container footer-bottom"><span>Copyright © 2026 MOA ARCHIVE</span><a href="https://txt.ibighit.com/eng/" target="_blank" rel="noopener noreferrer">TXT OFFICIAL SITE ↗</a></div>
+  </footer>
+</body>
+</html>

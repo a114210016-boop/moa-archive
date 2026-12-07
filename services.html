@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="瀏覽 TXT 演唱會收藏、專輯與推薦歌曲。">
+  <title>CONCERTS & MUSIC — MOA ARCHIVE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="services">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="主要導覽">
+      <a class="brand" href="index.html" aria-label="MOA ARCHIVE 首頁">MOA <span>ARCHIVE</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="開啟導覽選單"><span></span><span></span></button>
+      <div class="nav-menu" id="primary-menu">
+        <a class="nav-link" href="index.html">HOME</a><a class="nav-link" href="team.html">TEAM</a><a class="nav-link" href="services.html" aria-current="page">SERVICES</a><a class="nav-link" href="contact.html">CONTACT</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="page-hero services-hero">
+      <div class="container page-hero-inner">
+        <div><p class="eyebrow">LIVE · ALBUMS · TRACKS</p><h1>CONCERT<br>ARCHIVE</h1><p class="page-hero-subtitle">TXT Live &amp; Stage Collection</p><p class="page-hero-copy">收藏舞台上的光，也收藏旋律留下的餘韻。</p><a class="button button-dark" href="#concerts">BROWSE COLLECTION <span aria-hidden="true">↘</span></a></div>
+        <div class="page-hero-art"><img src="img/concerts/stage-abstract.svg" alt="" fetchpriority="high"></div>
+      </div>
+      <span class="page-index">03 / 04</span>
+    </section>
+
+    <nav class="archive-tabs container" aria-label="本頁內容">
+      <a href="#concerts">01 — CONCERTS</a><a href="#albums">02 — ALBUMS</a><a href="#tracks">03 — TRACKS</a>
+    </nav>
+
+    <section class="section container" id="concerts">
+      <div class="section-heading section-heading-row">
+        <div><p class="eyebrow">LIVE &amp; STAGE</p><h2>現場演出收藏</h2></div>
+        <p class="section-note">以分類探索不同舞台時刻。<br>目前圖片為原創示意素材。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="依演出類型篩選">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">ALL <span>全部</span></button>
+        <button class="filter-button" type="button" data-filter="tour" aria-pressed="false">TOUR <span>巡演</span></button>
+        <button class="filter-button" type="button" data-filter="fanmeeting" aria-pressed="false">FANMEETING <span>粉絲見面會</span></button>
+        <button class="filter-button" type="button" data-filter="special" aria-pressed="false">SPECIAL <span>特別舞台</span></button>
+      </div>
+      <p class="filter-status" aria-live="polite">顯示 6 個收藏</p>
+      <div class="concert-grid">
+        <article class="concert-card" data-category="tour">
+          <button class="gallery-trigger" type="button" data-image="img/concerts/stage-abstract.svg" data-caption="TOUR — 巡演舞台示意圖">
+            <img src="img/concerts/stage-abstract.svg" alt="巡演舞台的抽象霧藍色示意圖" loading="lazy"><span class="image-open" aria-hidden="true">VIEW ↗</span>
+          </button>
+          <div class="concert-info"><div class="card-meta"><span>TOUR</span><span>ARCHIVE 01</span></div><h3>巡演舞台</h3><p>以現場燈光與舞台構圖，收藏巡演中的能量。</p></div>
+        </article>
+        <article class="concert-card" data-category="tour">
+          <button class="gallery-trigger" type="button" data-image="img/concerts/stage-abstract.svg" data-caption="TOUR — 現場演出示意圖">
+            <img src="img/concerts/stage-abstract.svg" alt="現場演出與舞台燈光的抽象示意圖" loading="lazy"><span class="image-open" aria-hidden="true">VIEW ↗</span>
+          </button>
+          <div class="concert-info"><div class="card-meta"><span>TOUR</span><span>ARCHIVE 02</span></div><h3>現場演出</h3><p>記錄音樂響起時，舞台與觀眾之間的連結。</p></div>
+        </article>
+        <article class="concert-card" data-category="fanmeeting">
+          <button class="gallery-trigger" type="button" data-image="img/concerts/stage-abstract.svg" data-caption="FANMEETING — 粉絲見面會示意圖">
+            <img src="img/concerts/stage-abstract.svg" alt="粉絲見面會舞台氛圍的抽象示意圖" loading="lazy"><span class="image-open" aria-hidden="true">VIEW ↗</span>
+          </button>
+          <div class="concert-info"><div class="card-meta"><span>FANMEETING</span><span>ARCHIVE 03</span></div><h3>與 MOA 相遇</h3><p>以溫柔的舞台色彩，留下相聚時刻的記憶。</p></div>
+        </article>
+        <article class="concert-card" data-category="fanmeeting">
+          <button class="gallery-trigger" type="button" data-image="img/concerts/stage-abstract.svg" data-caption="FANMEETING — 舞台紀錄示意圖">
+            <img src="img/concerts/stage-abstract.svg" alt="見面會舞台與燈光的抽象示意圖" loading="lazy"><span class="image-open" aria-hidden="true">VIEW ↗</span>
+          </button>
+          <div class="concert-info"><div class="card-meta"><span>FANMEETING</span><span>ARCHIVE 04</span></div><h3>相聚的片刻</h3><p>以粉絲收藏視角，回望一場特別的相遇。</p></div>
+        </article>
+        <article class="concert-card" data-category="special">
+          <button class="gallery-trigger" type="button" data-image="img/concerts/stage-abstract.svg" data-caption="SPECIAL — 特別舞台示意圖">
+            <img src="img/concerts/stage-abstract.svg" alt="特別舞台設計的抽象示意圖" loading="lazy"><span class="image-open" aria-hidden="true">VIEW ↗</span>
+          </button>
+          <div class="concert-info"><div class="card-meta"><span>SPECIAL</span><span>ARCHIVE 05</span></div><h3>特別舞台</h3><p>收藏不同形式的演出與限定舞台印象。</p></div>
+        </article>
+        <article class="concert-card" data-category="special">
+          <button class="gallery-trigger" type="button" data-image="img/concerts/stage-abstract.svg" data-caption="SPECIAL — 現場特別企劃示意圖">
+            <img src="img/concerts/stage-abstract.svg" alt="特別企劃現場燈光的抽象示意圖" loading="lazy"><span class="image-open" aria-hidden="true">VIEW ↗</span>
+          </button>
+          <div class="concert-info"><div class="card-meta"><span>SPECIAL</span><span>ARCHIVE 06</span></div><h3>限定企劃</h3><p>珍藏舞台之外，令人記得的音樂企劃時刻。</p></div>
+        </article>
+      </div>
+      <p class="content-disclaimer">本階段使用原創抽象示意圖；活動名稱、年份與實際演出照片待素材核實後補入。</p>
+    </section>
+
+    <section class="section section-tint" id="albums">
+      <div class="container">
+        <div class="section-heading section-heading-row"><div><p class="eyebrow">ALBUM COLLECTION</p><h2>專輯收藏</h2></div><p class="section-note">從作品封面與音樂篇章，<br>回看 TXT 的不同時期。</p></div>
+        <div class="album-grid">
+          <article class="album-card"><div class="album-cover cover-blue"><img src="img/albums/album-cover.svg" alt="專輯封面示意圖，非官方專輯圖像" loading="lazy"><span>01</span></div><div class="album-info"><p class="eyebrow">THE DREAM CHAPTER</p><h3>STAR</h3><p>2019 · 專輯封面示意</p><a href="https://open.spotify.com/search/TXT%20The%20Dream%20Chapter%20STAR" target="_blank" rel="noopener noreferrer" class="text-link">在 Spotify 搜尋 ↗</a></div></article>
+          <article class="album-card"><div class="album-cover cover-lilac"><img src="img/albums/album-cover.svg" alt="專輯封面示意圖，非官方專輯圖像" loading="lazy"><span>02</span></div><div class="album-info"><p class="eyebrow">MINISODE 2</p><h3>THURSDAY’S CHILD</h3><p>2022 · 專輯封面示意</p><a href="https://open.spotify.com/search/TXT%20minisode%202%20Thursday%27s%20Child" target="_blank" rel="noopener noreferrer" class="text-link">在 Spotify 搜尋 ↗</a></div></article>
+          <article class="album-card"><div class="album-cover cover-slate"><img src="img/albums/album-cover.svg" alt="專輯封面示意圖，非官方專輯圖像" loading="lazy"><span>03</span></div><div class="album-info"><p class="eyebrow">THE NAME CHAPTER</p><h3>FREEFALL</h3><p>2023 · 專輯封面示意</p><a href="https://open.spotify.com/search/TXT%20The%20Name%20Chapter%20FREEFALL" target="_blank" rel="noopener noreferrer" class="text-link">在 Spotify 搜尋 ↗</a></div></article>
+        </div>
+        <p class="content-disclaimer">封面為原創示意圖，非官方專輯美術。外部連結開啟 Spotify 搜尋結果。</p>
+      </div>
+    </section>
+
+    <section class="section container" id="tracks">
+      <div class="section-heading"><p class="eyebrow">A FEW TRACKS TO BEGIN</p><h2>推薦聆聽</h2><p class="section-note">從這幾首歌開始，找到你想重返的音樂片刻。</p></div>
+      <div class="track-list">
+        <article class="track-row"><span class="track-number">01</span><div class="track-title"><h3>0X1=LOVESONG (I Know I Love You)</h3><p>THE CHAOS CHAPTER: FREEZE · 2021</p></div><p class="track-note">一段充滿張力的青春告白。</p><a class="track-link" href="https://open.spotify.com/search/TXT%200X1%3DLOVESONG" target="_blank" rel="noopener noreferrer" aria-label="在 Spotify 搜尋 0X1=LOVESONG">LISTEN ↗</a></article>
+        <article class="track-row"><span class="track-number">02</span><div class="track-title"><h3>Blue Hour</h3><p>minisode1: Blue Hour · 2020</p></div><p class="track-note">捕捉黃昏時分的輕盈與夢幻。</p><a class="track-link" href="https://open.spotify.com/search/TXT%20Blue%20Hour" target="_blank" rel="noopener noreferrer" aria-label="在 Spotify 搜尋 Blue Hour">LISTEN ↗</a></article>
+        <article class="track-row"><span class="track-number">03</span><div class="track-title"><h3>Deja Vu</h3><p>minisode 3: TOMORROW · 2024</p></div><p class="track-note">帶著回憶與重逢意象的推薦選曲。</p><a class="track-link" href="https://open.spotify.com/search/TXT%20Deja%20Vu" target="_blank" rel="noopener noreferrer" aria-label="在 Spotify 搜尋 Deja Vu">LISTEN ↗</a></article>
+      </div>
+      <p class="content-disclaimer">歌曲資訊與年份為編輯整理；連結前往 Spotify 搜尋，請以平台資料為準。</p>
+    </section>
+    <dialog class="lightbox" aria-label="舞台圖片檢視器">
+      <button class="lightbox-close" type="button" aria-label="關閉圖片">×</button>
+      <img alt="">
+      <p class="lightbox-caption"></p>
+    </dialog>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-main"><div class="footer-brand"><a class="brand" href="index.html">MOA <span>ARCHIVE</span></a><p>TXT Fan Archive</p></div><div class="footer-links"><a href="team.html">TEAM</a><a href="services.html">SERVICES</a><a href="contact.html">CONTACT</a></div><div class="footer-note"><p>非官方粉絲網站，僅供學習與作品展示。</p><p>本網站與 TOMORROW X TOGETHER 及其官方團隊無隸屬關係。</p></div></div>
+    <div class="container footer-bottom"><span>Copyright © 2026 MOA ARCHIVE</span><a href="https://txt.ibighit.com/eng/" target="_blank" rel="noopener noreferrer">TXT OFFICIAL SITE ↗</a></div>
+  </footer>
+</body>
+</html>
